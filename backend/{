@@ -1,0 +1,1 @@
+    exec(`ODAFileConverter "s" "ACAD2010" "DXF" "1" "0"`, [dwgPath, path.dirname(dwgPath)], (err) =
