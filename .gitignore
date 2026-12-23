@@ -1,0 +1,6 @@
+node_modules/
+frontend/build/
+.env
+*.glb
+*.log
+test-output/
