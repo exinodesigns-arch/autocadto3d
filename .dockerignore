@@ -1,0 +1,12 @@
+**
+!package*.json
+!backend/
+!backend/package.json
+!backend/*.js
+!frontend/
+!frontend/package.json
+!frontend/build.js
+!frontend/src/
+!frontend/src/**
+!samples/
+!samples/*.dxf
